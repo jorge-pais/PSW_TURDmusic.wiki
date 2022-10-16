@@ -29,5 +29,4 @@ For multimedia organization and automatic metadata fetching, there exists [plex]
 [Soulseek](http://www.slsknet.org/news/), is a p2p file sharing network, with an heavy focus on music sharing, yet does not include any organization features. Since the demise of Napster, peer-to-peer file sharing services have seen a decline in usage, being only really used by a niche group of users.
 
 ## Product Vision Board
-![ProductVisionBoard]
-(uploads/8d7c4de5570a989e35bbe1897ed12796/ProductVisionBoard.jpg)
+![ProductVisionBoard](uploads/8d7c4de5570a989e35bbe1897ed12796/ProductVisionBoard.jpg)
