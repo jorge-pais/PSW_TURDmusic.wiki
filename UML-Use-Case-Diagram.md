@@ -1,3 +1,1 @@
-[TODO] UML Use Case Diagram deliverable
-
-All the use cases that depict the interactions between actors and the developed application, giving a holistic perspective of the system and its boundaries. 
+![Use_Case_Diagram](uploads/b5923e487a967a71eb9816906ad97aa6/Use_Case_Diagram.jpg)
