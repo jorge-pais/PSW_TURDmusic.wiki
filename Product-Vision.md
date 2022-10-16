@@ -1,4 +1,4 @@
-# Yet Nameless Music Organizer - Product vision
+# Yet Nameless Music Organizer
 
 The idea of this application is to provide users with a simple yet powerful way to organize any catalog of local music files, fetch metadata and share these directly with anyone they want.
 
