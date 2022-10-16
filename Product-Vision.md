@@ -27,3 +27,6 @@ This software also facilitates the direct sharing of music files between users t
 For multimedia organization and automatic metadata fetching, there exists [plex](https://www.plex.tv/), but sharing requires the setup of a local server. Also supports playback and multimedia transcoding. It is one of the most widely used applications for media center enthusiasts, and supports automatic metadata fetching for all types of files
 
 [Soulseek](http://www.slsknet.org/news/), is a p2p file sharing network, with an heavy focus on music sharing, yet does not include any organization features. Since the demise of Napster, peer-to-peer file sharing services have seen a decline in usage, being only really used by a niche group of users.
+
+## Product Vision Board
+![WhatsApp_Image_2022-10-16_at_22.10.12](uploads/2ce174f34a8a4b60217707ae404d196b/WhatsApp_Image_2022-10-16_at_22.10.12.jpeg)
