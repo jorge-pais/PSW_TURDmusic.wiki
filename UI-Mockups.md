@@ -1,5 +1,3 @@
-[TODO] UI (User Interface) Mockups deliverable.
+# UI (User Interface) Mockups deliverable.
 
-You are only required to provide non-functional mockups (can be a drawings or you can use any free UI mockup tool). User Stories (and their Acceptance Tests) usually refer to one or more UI mockups, that depict their functionality in visual terms. Don't forget to link these together, for effective traceability. 
-
-If your project does not have a Graphical User Interface, you should provide a suitable textual/visual depiction of how the user is to interact with your application, as to understand, at least, how to perform the acceptance tests.
+Our UI/UX mockups can be found in [this online powerpoint presentation](https://1drv.ms/p/s!AtISgw3OlEW0goYJ1eeLlFrfs90j0Q?e=P6HOrm) or [this mirror](uploads/5a479260464b26f47a0b61a1b8f18f77/mockups-v3.pptx).
