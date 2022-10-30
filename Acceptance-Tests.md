@@ -1,1 +1,1 @@
-All of our acceptance test can be found in [this .pdf file](uploads/34cb203477da79e5e3bf490f6c006965/acceptanceTests.pdf)
+All of our acceptance tests can be found in [this .pdf file](uploads/34cb203477da79e5e3bf490f6c006965/acceptanceTests.pdf)
