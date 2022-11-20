@@ -1,5 +1,3 @@
-# Projeto Software - Sprint 3
-
 ## Sprint Goal
 
 The goal for this sprint is to finish the core functionality of the application in CLI mode, and start work on the User Interface and User Experience.
