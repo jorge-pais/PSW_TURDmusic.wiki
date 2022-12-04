@@ -1,3 +1,2 @@
-[TODO] UML Sequence Diagram deliverable 
-
-(check the iteration guide on moodle for more details on this deliverable, later on).
+This sequence diagram describes the different object interactions which occur upon scanning a file path for songs.
+![SequenceDiagram](uploads/5452027d1eb0a3cf93d65a78714ff980/SequenceDiagram.jpeg)
