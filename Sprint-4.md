@@ -6,7 +6,7 @@ The goal of this sprint is to interconnect the GUI with the core functions, and 
 
 In terms of actual application development, this sprint will be focused on developing the base UI/UX behaviour, being that this work will be realized mostly by Jorge and Renato during the following weeks. Meanwhile David will end work on fetching metadata.
 
-Due to the pace of development of the last sprint, along with the time requirements for other courses, it was decided to change the scope of the project features by excluding the peer-to-peer file sharing component. As such user stories have been updated, while the other past deliverables will be updated during the sprint.
+Due to the pace of development of the last sprint, along with the time requirements for other courses, it was decided to change the scope of the project features by excluding the peer-to-peer file sharing component. As such user stories have been updated, while the other past deliverables will be updated during the next sprint.
 
 ### Division of work/ User stories
 
