@@ -8,11 +8,12 @@ The application is pretty much done, all that is left to do are simply minor alt
 
 The time requirements for the other courses makes it very difficult to plan for this sprint. But since there are very few things to do on the source code the emphasis of this sprint will be on improving the past deliverables.
 
-### Division of work/ User stories
+### Division of work / User stories
 
-Since the application is mostly done, the majority of work was done on the deliverables where all elements contributed for improving the past ones addressing some of the issues noted in the evaluation notes, and worked on the Component and Deployment diagrams. Since the user stories have been updated, in this section we've disregarded these and opted for a more general approach.
+Since the application is mostly done, the majority of work was done on the deliverables where all elements contributed for improving the past ones addressing some of the issues noted in the evaluation notes, and worked on the Component and Deployment diagrams. Since the user stories have been updated, in this section we've disregarded these and opted for attributing work in a more general approach, since we've worked on the same things at the same time.
 
 In terms of source code, David worked on connecting the GUI and the metadata fetching, Jorge worked on some GUI tweaks and bug splatting and Renato did the search functionality along with some minor GUI tweaks.
+
 ---
 
 ## Done user stories
