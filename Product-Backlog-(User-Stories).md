@@ -1,1 +1,1 @@
-![image](uploads/715cc90922053629e18845fa268a1c1e/image.png)
+![image](uploads/50f95eec43874f240cb71d8d72bf164e/image.png)
