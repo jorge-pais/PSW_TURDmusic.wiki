@@ -1,1 +1,4 @@
-![Class_Diagram](uploads/0206d1c7e6310b6a6d1b90b647f848ac/Class_Diagram.jpg)
+![classDiagram2](uploads/0664535da9ae97e3ad4858272ed1ce27/classDiagram2.png)
+
+Even though all relations between the major data structure objects are specified, the attributes within each class contain ArrayLists for describing these relations.
+In the settings objects all the string attributes are actually keys to access system specific preferences in java's preference API.
