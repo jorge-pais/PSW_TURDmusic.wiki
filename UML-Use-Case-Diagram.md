@@ -1,1 +1,1 @@
-![Use_Case_Diagram](uploads/b5923e487a967a71eb9816906ad97aa6/Use_Case_Diagram.jpg)
+![Use_Case_Diagram](uploads/7d1485c25886000d85143e7808145043/Use_Case_Diagram.png)
