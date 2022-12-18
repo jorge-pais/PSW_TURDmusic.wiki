@@ -4,7 +4,7 @@
 
 ![Navigation-2](uploads/d1169eb56e9fd6e1a03f1d437664e0d6/image.png)
 
-![SongContextMenu-1](uploads/9a675309ab3a012e29bb01751ad1085d/image.png)
+![SongContextMenu_1](uploads/2aac11fd25ff4cd15d82e5e83d807789/image.png)
 
 ![Launch-2](uploads/f810705bd6efeef8aee89a033bb3f72d/image.png)
 
