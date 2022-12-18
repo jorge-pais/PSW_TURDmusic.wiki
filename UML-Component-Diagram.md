@@ -1,1 +1,1 @@
-![CompDiagram](uploads/a3132f6bcd66e3859f8b9198abbdee70/CompDiagram.jpg)
+![CompDiagram_1_](uploads/04bdbfa3e94e9c846e630c8d8f53fb47/CompDiagram_1_.jpg)
