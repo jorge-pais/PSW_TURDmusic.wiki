@@ -1,3 +1,1 @@
-[TODO] Deployment Diagram deliverable
-
-The physical deployment of your system, depicting the mapping of (system) components to (physical) nodes. It should come as an aid to installing the system.
+![DeploymentDiagram](uploads/ccbf63e42bbf9abb104d9c398629016d/DeploymentDiagram.jpg)
