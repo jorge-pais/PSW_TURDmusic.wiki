@@ -30,7 +30,7 @@ For multimedia organization and automatic metadata fetching, there exists [plex]
 
 ## Business Goals
 
-The plan wants to open source the app under the GPL3 license, so that user can use it freely on their personal computers or expand the functionalities. Close an existing gap in the market of music organizes with a revolutionary metadata fetching functionality.
+The plan is to open-source the TURDmusic application under the GPL3 license, so that users can use it freely on their personal computers, expand it's functionalities or even port it to other platforms if they're so inclined. The app is intended to close an existing gap in the market of music organization with a free and revolutionary metadata fetching functionality.
 
 ## Product Vision Board
 ![WhatsApp_Image_2022-12-18_at_17.22.34](uploads/98a4ef5fd44896542cdbb6cdac80ebec/WhatsApp_Image_2022-12-18_at_17.22.34.jpeg)
