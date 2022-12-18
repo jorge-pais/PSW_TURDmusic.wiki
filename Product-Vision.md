@@ -1,4 +1,4 @@
-# Yet Nameless Music Organizer
+# TURD - Totally Unified Relatable and Deliverable Music
 
 The idea of this application is to provide users with a simple yet powerful way to organize any catalog of local music files, fetch metadata and share these directly with anyone they want.
 
@@ -17,7 +17,7 @@ Musicians might also be interested in using the platform to share their music wi
 6. Keeping track of listening statistics.
 
 ## Which software attributes determine the satisfaction of those needs?
-In order to keep local tracks organized, the software scans the provided user directories for audio files and creates entries for all tracks that contain metadata. Having these, the user can search through individual songs, artists, albums or genres and listen to these or add them to a playlist if they so desire. It is also possible to keep track of what songs are being listened to. For files that don't contain metadata, the yet nameless music organizer will try to query [musicbrainz](https://musicbrainz.org/) for any available information given the file name. 
+In order to keep local tracks organized, the software scans the provided user directories for audio files and creates entries for all tracks that contain metadata. Having these, the user can search through individual songs, artists, albums or genres and listen to these or add them to a playlist if they so desire. It is also possible to keep track of what songs are being listened to. For files that don't contain metadata, the TURDmusic application will try to query [musicbrainz](https://musicbrainz.org/) for any available information given the file name. 
 All these features are fully available for all offline users of the application.
 
 This software also facilitates the direct sharing of music files between users through peer-to-peer connections. Users can login to the service and be able to share private links to their files directly, or announce publicly on a centralized listing stored on a database for every user to see. 
