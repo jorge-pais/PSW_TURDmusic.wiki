@@ -1,1 +1,1 @@
-![userStories](uploads/d2914ccfbfad0c2573d22b8a1e37b11f/userStories.png)
+![image](uploads/715cc90922053629e18845fa268a1c1e/image.png)
