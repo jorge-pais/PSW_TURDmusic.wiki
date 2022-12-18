@@ -28,5 +28,9 @@ For multimedia organization and automatic metadata fetching, there exists [plex]
 
 [Soulseek](http://www.slsknet.org/news/), is a p2p file sharing network, with an heavy focus on music sharing, yet does not include any organization features. Since the demise of Napster, peer-to-peer file sharing services have seen a decline in usage, being only really used by a niche group of users.
 
+## Business Goals
+
+The plan wants to open source the app under the GPL3 license, so that user can use it freely on their personal computers or expand the functionalities. Close an existing gap in the market of music organizes with a revolutionary metadata fetching functionality.
+
 ## Product Vision Board
 ![WhatsApp_Image_2022-12-18_at_17.22.34](uploads/98a4ef5fd44896542cdbb6cdac80ebec/WhatsApp_Image_2022-12-18_at_17.22.34.jpeg)
