@@ -1,2 +1,2 @@
 This diagram describes the state behavior of the graphical user interface. The song view state encompasses the main view of the application, which changes for the type of content being viewed (Songs, Albums, Artists and Playlists)
-![StateDiagram](uploads/32304bd34580481cded3633768335a2d/StateDiagram.jpeg)
+![StateDiagram](uploads/9fb0472b9294cf8550b6386efe330904/StateDiagram.PNG)
