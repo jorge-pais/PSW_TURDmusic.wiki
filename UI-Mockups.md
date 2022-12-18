@@ -1,3 +1,3 @@
 ### UI (User Interface) Mockups deliverable.
 
-Our UI/UX mockups can be found in [this online powerpoint presentation](https://1drv.ms/p/s!AtISgw3OlEW0goYJ1eeLlFrfs90j0Q?e=P6HOrm) or [this mirror](uploads/5a479260464b26f47a0b61a1b8f18f77/mockups-v3.pptx).
+Our *updated* UI/UX mockups can be found in [this powerpoint presentation](uploads/4c08f1a9ca953b72be381d570c79e45a/mockups_final_novo.pptx), which includes the IDs and brief descriptions of each UI page, or this [pdf file](uploads/6f4fb2c3bf4ec618b956f5a0559609ac/mockups_final_novo.pdf).
