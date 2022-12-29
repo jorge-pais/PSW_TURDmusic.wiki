@@ -14,7 +14,7 @@ To launch the application, the `run.sh` shell script can be run from either the 
 
 ## Windows
 
-Installing the application is justs a matter of running the self-extracting executable `turd_win32.exe` and choosing where the application files are to be placed. To run the application, it is required to open the batch file `run.bat` by either opening it on file explorer, or running it within the windows command prompt. It is recommended to create a shortcut to this file.
+Installing the application is just a matter of running the self-extracting executable `turd_win32.exe` and choosing where the application files are to be placed. To run the application, it is required to open the batch file `run.bat` by either opening it on file explorer, or running it within the windows command prompt. It is recommended to create a shortcut to this file.
 
 ## Disclaimer
 
