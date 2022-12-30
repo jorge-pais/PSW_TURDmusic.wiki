@@ -18,4 +18,4 @@ Installing the application is just a matter of running the self-extracting execu
 
 ## Disclaimer
 
-This software was developed targeting the latest JDK version at the time, which is Java 19. The problem is that building Java executables proved quite challenging, since the current JRE for desktops is only version 8. For this reason, it was decided to include a copy of the OpenJFX library within the install files. For Windows, an free version of the JDK is also included.
+This software was developed targeting the latest JDK version at the time, which is Java 19. The problem is that building Java executables proved quite challenging, since the current JRE for desktops is only version 8. For this reason, it was decided to include a copy of the OpenJFX library within the install files. For Windows, a free version of the JDK is also included.
