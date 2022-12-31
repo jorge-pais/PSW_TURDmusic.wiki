@@ -1,3 +1,1 @@
-[TODO] User Manual deliverable
-
-Coming soon enough...
+[User_Manual.pdf](uploads/06311a1ab4946c36e8a640c915eb72c8/User_Manual.pdf)
