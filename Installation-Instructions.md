@@ -1,4 +1,4 @@
-To install the TURDmusic desktop application, there are [packages](https://gitlab.com/psw_22_231/1meect02/t02_1/-/releases) for both [Windows](https://1drv.ms/u/s!AtISgw3OlEW0gp58HnunRwfG_3xOwg?e=IpjiUf) and [Linux](https://1drv.ms/u/s!AtISgw3OlEW0gp8AypMAeRq_J_D26Q?e=2NkDoV) operative systems.
+To install the TURDmusic desktop application, there are [packages](https://github.com/jorge-pais/PSW_TURDmusic/releases/tag/v0.1.0) for both Windows and Linux operative systems. Only x86_64 is supported.
 
 ## GNU/Linux
 
